@@ -1,0 +1,21 @@
+{
+  "video_sha256": "3f319f51c58bf876604110425f814c8ad95997d6c58bede48e5e614ab96adfb8",
+  "reference_frame": 90, "partner_frame": 103, "image_size_wh": [540, 960],
+  "provenance": "Frame-specific, manually reviewed at native resolution. Correspondences were identified from image appearance, including local grayscale template refinement on some points. Coordinates follow displayed 540x960 image pixel centers.",
+  "fruits": [
+    {"id":"S01","center_px":[415,319],"shoulder_px":[415,296],
+     "label":"上层双果的后果。近景中可分辨其绿色绕结，参考帧被挡。",
+     "build_frames":[870,920],"detail_frame":910,"detail_center_px":[299,361],
+     "observations":{"870":[36.3,226.3],"880":[86.4,259.3],"900":[225.2,292.2],"910":[286.4,285.5],"920":[338.1,280.1],"935":[420.8,278.5]},
+     "identity_check":{"feature":"distal tip of the rear red fruit, distinct from the stem and from the front fruit","reference_observed_px":[417.5,337.9],"neighbour_tip_px":[443,328],"partner_observed_px":[398.2,345.1],"partner_neighbour_tip_px":[424,336],"observations":{"870":[72.2,353.8],"880":[120.0,387.4],"910":[308.8,406.0],"920":[357.2,401.8],"935":[434.8,401.3]}}},
+    {"id":"S02","center_px":[437,309],"shoulder_px":[432,285],"label":"上层双果的前果，标出萼片上方浅绿色线的亮弯。","observations":{"90":[427.5,279.6],"103":[407.7,287.7],"79":[427.0,280.9],"114":[395.4,283.0]}},
+    {"id":"S03","center_px":[487,290],"shoulder_px":[495,276],"label":"上层最右果，标在细绿绕结下端；右侧另有粗藤。","observations":{"90":[495.4,272.6],"103":[478.9,281.5],"79":[491.8,273.4],"114":[471.4,278.2]}},
+    {"id":"S04","center_px":[442,439],"shoulder_px":[444.7,423.0],"label":"中层右侧，标出萼片上方细线开始变粗的弯点。","observations":{"90":[445.4,413.9],"103":[426.6,420.8],"79":[444.3,413.2],"114":[414.9,419.7]}},
+    {"id":"S05","center_px":[144,541],"shoulder_px":[135.7,519.9],"label":"中层左侧，标出绕结上部的横纹；下方有横藤。","observations":{"90":[136.5,512.1],"103":[106.5,510.9],"79":[147.1,517.2],"114":[73.8,503.7]}},
+    {"id":"S06","center_px":[507,599],"shoulder_px":[524.0,589.5],"label":"右侧边缘双果的左果，标出斜线转近竖直的肘弯。","observations":{"90":[527.3,581.1],"103":[512.6,588.9],"79":[522.7,577.8],"114":[503.2,595.2]}},
+    {"id":"S07","center_px":[527,621],"shoulder_px":[531.7,603.5],"label":"右缘双果的右果，标出椭圆绕结；右侧出画。","observations":{"90":[537.5,598.9],"103":[520.5,607.2],"79":[534.1,594.9],"114":[510.0,613.8]}},
+    {"id":"S08","center_px":[350,685],"shoulder_px":[353.4,673.4],"label":"下层叶后果，标在短钩上部的深色折纹；更高处被挡。","partial":true,"reference_readout_uncertainty_px":2,"observations":{"90":[352.7,668.7],"103":[330.0,670.3],"114":[310.1,671.6],"120":[293.1,681.5],"124":[279.1,696.5],"141":[236.0,740.7]}},
+    {"id":"S09","center_px":[314,748],"shoulder_px":[327.5,726.1],"label":"底部并排双果的左果，标出离开萼片后的第一处折弯。","observations":{"90":[328.7,716.1],"103":[302.2,716.9],"79":[334.2,716.4],"114":[278.0,717.1]}},
+    {"id":"S10","center_px":[350,738],"shoulder_px":[363.4,722.9],"label":"底部并排双果的右果，标出小环上端的亮弯。","observations":{"90":[366.7,715.7],"103":[340.1,717.5],"79":[372.3,714.2],"114":[317.0,719.9]}}
+  ]
+}

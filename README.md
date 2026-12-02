@@ -2,12 +2,17 @@
 
 RGB-D dataset for greenhouse fruit harvesting perception (mango, orange, pepper, strawberry).
 
+## Strawberry rack demonstration
+
+The [reconstruction and picking-pose source code](rack-reconstruction/) accompanies the [strawberry rack research film](https://luoyanai.github.io/projects/tovep/#video). It reconstructs an RGB video sequence, estimates visible stem-picking intervals, and registers their geometry to a 3D Gaussian scene. The RGB-D benchmark below covers the four-crop TOVEP study.
+
 ## Directory layout
 
 ```
 TOVEP-RGBD-Harvest/
 ├── README.md
 ├── prompt.txt
+├── rack-reconstruction/
 ├── annotations/
 │   ├── decision_gt_index.json
 │   └── decision_gt/
